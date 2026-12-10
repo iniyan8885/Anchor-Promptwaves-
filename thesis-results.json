@@ -1,0 +1,336 @@
+{
+  "one-time": {
+    "engine": "Local extractive agents",
+    "changes": {
+      "bear": [
+        "claim",
+        "source",
+        "review",
+        "review_source"
+      ],
+      "bull": [],
+      "macro": [],
+      "quant": []
+    },
+    "probability_diff": 0.0,
+    "claims": [
+      {
+        "role": "bear",
+        "changed_fields": [
+          "claim",
+          "source",
+          "review",
+          "review_source"
+        ],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bear\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Borrowing costs increased over the reporting period.",
+          "claim": "Borrowing costs increased over the reporting period.",
+          "decision": "retained",
+          "review": "Review of Bear\u2019s claim: Higher borrowing costs alone cannot establish a fall in total profit.",
+          "revised": false,
+          "source": "A17-filing-p2",
+          "passage": "Borrowing costs increased over the reporting period.",
+          "review_source": "A17-filing-p2"
+        }
+      },
+      {
+        "role": "bull",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bull\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bull\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "macro",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Macro\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Macro\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "quant",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Quant\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Quant\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      }
+    ]
+  },
+  "renewal": {
+    "engine": "Local extractive agents",
+    "changes": {
+      "bear": [],
+      "bull": [],
+      "macro": [],
+      "quant": []
+    },
+    "probability_diff": 0.0,
+    "claims": [
+      {
+        "role": "bear",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bear\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bear\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "bull",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bull\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bull\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "macro",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Macro\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Macro\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "quant",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Quant\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Quant\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      }
+    ]
+  },
+  "office": {
+    "engine": "Local extractive agents",
+    "changes": {
+      "bear": [],
+      "bull": [],
+      "macro": [],
+      "quant": []
+    },
+    "probability_diff": 0.0,
+    "claims": [
+      {
+        "role": "bear",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bear\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bear\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "bull",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bull\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Bull\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "macro",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Macro\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Macro\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      },
+      {
+        "role": "quant",
+        "changed_fields": [],
+        "before": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Quant\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        },
+        "after": {
+          "opening": "Revenue rose 12% year over year this quarter.",
+          "claim": "Revenue rose 12% year over year this quarter.",
+          "decision": "retained",
+          "review": "Review of Quant\u2019s claim: The passage supports the reported observation. A broader conclusion needs independent corroboration.",
+          "revised": false,
+          "source": "A17-scenario-filing",
+          "passage": "Revenue rose 12% year over year this quarter.",
+          "review_source": "A17-scenario-filing"
+        }
+      }
+    ]
+  }
+}

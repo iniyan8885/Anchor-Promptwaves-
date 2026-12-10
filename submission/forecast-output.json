@@ -1,0 +1,270 @@
+{
+  "id": "e5064b473abf491abfc3f49a0a39992b",
+  "dataset_kind": "synthetic demonstration",
+  "cutoff": "2025-02-21",
+  "disclosure": "Educational simulation only. Not investment advice. All positions are virtual paper trades. Forecasts are calibrated probabilities that may abstain on thin or conflicting evidence. AI-assisted; verify sources. Data as of cutoff.",
+  "forecast_cards": {
+    "A17": {
+      "company": "A17",
+      "p": 0.997,
+      "set": [
+        "UP"
+      ],
+      "abstain": false,
+      "abstain_reason": "",
+      "claims_used": [],
+      "delta": 0.0,
+      "as_of": "2025-02-21",
+      "data_status": "ok",
+      "snapshot_hash": "913e26ccf7f9",
+      "model_version": "anchor-v1.2",
+      "disclosure": "Educational simulation. Virtual positions only. Not investment advice."
+    },
+    "B08": {
+      "company": "B08",
+      "p": 0.997,
+      "set": [
+        "UP"
+      ],
+      "abstain": false,
+      "abstain_reason": "",
+      "claims_used": [],
+      "delta": 0.0,
+      "as_of": "2025-02-21",
+      "data_status": "ok",
+      "snapshot_hash": "913e26ccf7f9",
+      "model_version": "anchor-v1.2",
+      "disclosure": "Educational simulation. Virtual positions only. Not investment advice."
+    },
+    "C12": {
+      "company": "C12",
+      "p": 0.997,
+      "set": [
+        "UP"
+      ],
+      "abstain": false,
+      "abstain_reason": "",
+      "claims_used": [],
+      "delta": 0.0,
+      "as_of": "2025-02-21",
+      "data_status": "ok",
+      "snapshot_hash": "913e26ccf7f9",
+      "model_version": "anchor-v1.2",
+      "disclosure": "Educational simulation. Virtual positions only. Not investment advice."
+    },
+    "D21": {
+      "company": "D21",
+      "p": 0.003,
+      "set": [
+        "DOWN"
+      ],
+      "abstain": false,
+      "abstain_reason": "",
+      "claims_used": [],
+      "delta": 0.0,
+      "as_of": "2025-02-21",
+      "data_status": "ok",
+      "snapshot_hash": "913e26ccf7f9",
+      "model_version": "anchor-v1.2",
+      "disclosure": "Educational simulation. Virtual positions only. Not investment advice."
+    },
+    "E09": {
+      "company": "E09",
+      "p": 0.003,
+      "set": [
+        "DOWN"
+      ],
+      "abstain": false,
+      "abstain_reason": "",
+      "claims_used": [],
+      "delta": 0.0,
+      "as_of": "2025-02-21",
+      "data_status": "ok",
+      "snapshot_hash": "913e26ccf7f9",
+      "model_version": "anchor-v1.2",
+      "disclosure": "Educational simulation. Virtual positions only. Not investment advice."
+    }
+  },
+  "forecasts": {
+    "A17": {
+      "probability": 0.9969879518072289,
+      "horizon_sessions": 20,
+      "validation_windows": 11,
+      "test_windows": 3,
+      "test_dates": [
+        "2024-11-04",
+        "2024-12-02",
+        "2024-12-30"
+      ],
+      "test_brier": 1.3562919402362975e-05,
+      "test_baseline_brier": 1.3562919402362975e-05,
+      "candidate_brier": 0.0007049609631092177,
+      "baseline_brier": 0.0007049609631092177,
+      "raw_scores": [
+        0.07692307692307687,
+        0.030303030303030276,
+        0.018867924528301883,
+        0.013698630136986356,
+        0.010752688172043001,
+        0.008849557522123908,
+        0.007518796992481258,
+        0.006535947712418277,
+        0.005780346820809301,
+        0.005181347150259086,
+        0.0046948356807511304
+      ],
+      "scores_n": 11,
+      "pred_set": [
+        "UP"
+      ],
+      "conformal_abstain": false,
+      "conformal_reason": ""
+    },
+    "B08": {
+      "probability": 0.9969879518072289,
+      "horizon_sessions": 20,
+      "validation_windows": 11,
+      "test_windows": 3,
+      "test_dates": [
+        "2024-11-04",
+        "2024-12-02",
+        "2024-12-30"
+      ],
+      "test_brier": 1.3562919402362975e-05,
+      "test_baseline_brier": 1.3562919402362975e-05,
+      "candidate_brier": 0.0007049609631092177,
+      "baseline_brier": 0.0007049609631092177,
+      "raw_scores": [
+        0.07692307692307687,
+        0.030303030303030276,
+        0.018867924528301883,
+        0.013698630136986356,
+        0.010752688172043001,
+        0.008849557522123908,
+        0.007518796992481258,
+        0.006535947712418277,
+        0.005780346820809301,
+        0.005181347150259086,
+        0.0046948356807511304
+      ],
+      "scores_n": 11,
+      "pred_set": [
+        "UP"
+      ],
+      "conformal_abstain": false,
+      "conformal_reason": ""
+    },
+    "C12": {
+      "probability": 0.9969879518072289,
+      "horizon_sessions": 20,
+      "validation_windows": 11,
+      "test_windows": 3,
+      "test_dates": [
+        "2024-11-04",
+        "2024-12-02",
+        "2024-12-30"
+      ],
+      "test_brier": 1.3562919402362975e-05,
+      "test_baseline_brier": 1.3562919402362975e-05,
+      "candidate_brier": 0.0007049609631092177,
+      "baseline_brier": 0.0007049609631092177,
+      "raw_scores": [
+        0.07692307692307687,
+        0.030303030303030276,
+        0.018867924528301883,
+        0.013698630136986356,
+        0.010752688172043001,
+        0.008849557522123908,
+        0.007518796992481258,
+        0.006535947712418277,
+        0.005780346820809301,
+        0.005181347150259086,
+        0.0046948356807511304
+      ],
+      "scores_n": 11,
+      "pred_set": [
+        "UP"
+      ],
+      "conformal_abstain": false,
+      "conformal_reason": ""
+    },
+    "D21": {
+      "probability": 0.0030120481927710845,
+      "horizon_sessions": 20,
+      "validation_windows": 11,
+      "test_windows": 3,
+      "test_dates": [
+        "2024-11-04",
+        "2024-12-02",
+        "2024-12-30"
+      ],
+      "test_brier": 1.356291940236295e-05,
+      "test_baseline_brier": 1.356291940236295e-05,
+      "candidate_brier": 0.0007049609631092185,
+      "baseline_brier": 0.0007049609631092185,
+      "raw_scores": [
+        0.07692307692307693,
+        0.030303030303030304,
+        0.018867924528301886,
+        0.0136986301369863,
+        0.010752688172043012,
+        0.008849557522123894,
+        0.007518796992481203,
+        0.006535947712418301,
+        0.005780346820809248,
+        0.0051813471502590676,
+        0.004694835680751174
+      ],
+      "scores_n": 11,
+      "pred_set": [
+        "DOWN"
+      ],
+      "conformal_abstain": false,
+      "conformal_reason": ""
+    },
+    "E09": {
+      "probability": 0.0030120481927710845,
+      "horizon_sessions": 20,
+      "validation_windows": 11,
+      "test_windows": 3,
+      "test_dates": [
+        "2024-11-04",
+        "2024-12-02",
+        "2024-12-30"
+      ],
+      "test_brier": 1.356291940236295e-05,
+      "test_baseline_brier": 1.356291940236295e-05,
+      "candidate_brier": 0.0007049609631092185,
+      "baseline_brier": 0.0007049609631092185,
+      "raw_scores": [
+        0.07692307692307693,
+        0.030303030303030304,
+        0.018867924528301886,
+        0.0136986301369863,
+        0.010752688172043012,
+        0.008849557522123894,
+        0.007518796992481203,
+        0.006535947712418301,
+        0.005780346820809248,
+        0.0051813471502590676,
+        0.004694835680751174
+      ],
+      "scores_n": 11,
+      "pred_set": [
+        "DOWN"
+      ],
+      "conformal_abstain": false,
+      "conformal_reason": ""
+    }
+  },
+  "evaluation": {
+    "resolved_company_windows": 15,
+    "distinct_dates": [
+      "2024-11-04",
+      "2024-12-02",
+      "2024-12-30"
+    ],
+    "pooled_brier": 1.3562919402362966e-05,
+    "pooled_baseline": 1.3562919402362966e-05
+  }
+}

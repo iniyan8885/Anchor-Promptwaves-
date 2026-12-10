@@ -1,0 +1,27 @@
+{
+  "id": "e5064b473abf491abfc3f49a0a39992b",
+  "dataset_kind": "synthetic demonstration",
+  "cutoff": "2025-02-21",
+  "disclosure": "Educational simulation only. Not investment advice. All positions are virtual paper trades. Forecasts are calibrated probabilities that may abstain on thin or conflicting evidence. AI-assisted; verify sources. Data as of cutoff.",
+  "cash": 0.7,
+  "weights": {
+    "A17": 0.1,
+    "B08": 0.1,
+    "C12": 0.1
+  },
+  "limits": {
+    "capital": 100000,
+    "company": 0.1,
+    "sector": 0.25,
+    "cash": 0.2,
+    "drawdown": 0.1
+  },
+  "explanations": {
+    "A17": "\u20b910,000. The company cap binds.",
+    "B08": "\u20b910,000. The company cap binds.",
+    "C12": "\u20b910,000. The company cap binds.",
+    "D21": "\u20b90. Forecast did not clear the 50% eligibility threshold.",
+    "E09": "\u20b90. Forecast did not clear the 50% eligibility threshold."
+  },
+  "risk_reason": "Standard exposure rules applied."
+}

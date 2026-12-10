@@ -1,0 +1,6 @@
+state
+.env
+.venv
+__pycache__
+.git
+submission

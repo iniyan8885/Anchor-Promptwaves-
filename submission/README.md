@@ -1,0 +1,10 @@
+# Synthetic rehearsal
+The video and screenshots document the prior release, before the trust, snapshot, compare-panel and forecast-wording changes. On that release a fresh Chromium session ran the local extractive engine on the signed synthetic snapshot, followed an evidence citation and compared the baseline with the rate hike. The JSON exports were captured from those browser requests and are kept unchanged. All four records were fetched and compared for equality after restarting the server.
+
+Limits disclosed plainly: on the synthetic evaluation the pooled forecast Brier score equals the baseline, so the forecast layer shows no skill beyond the baseline. The counterfactual experiment is thin: only the one-time transcript changes the outcome (Bear only), while renewal and office change nothing. Hosted-model variation was not measured. The original default demo produces the separate cash-only export. All cash and positions are virtual.
+
+Trust disclosure: the packaged judging service is self-signed. `synthetic_mvp.py` generates a rehearsal key on the host at first start and signs the synthetic fixtures with it. That key is not an organiser key, so the service has no organiser trust. The exports and video were recorded before this fix, so they show the older label "team-signed synthetic fixture", which means the same local rehearsal key. Current runs report `trust_basis` "signed synthetic fixture (rehearsal key)" and `trust_issuer` "local rehearsal key (synthetic, not an organiser)".
+
+Also changed in this release: signatures cover every document field except the signature and `trust_basis`, so an edited `event`, `shock_only`, `type`, `scenario` or `origin` is no longer trusted. The active snapshot is recomputed on load and refused on a mismatch. The thesis results file is unchanged by these fixes.
+
+No public hosting URL or authenticated hosted-model result is included. The packaged Dockerfile starts the same synthetic judging service. Mount persistent storage at /var/lib/anchor. Install requirements-dev.txt alongside requirements.txt for the README pytest command.

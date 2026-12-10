@@ -1,0 +1,12 @@
+# Exact pins are versions exercised by the offline harness. fastapi, httpx, langgraph and yfinance could not be
+# read in that environment and keep their tested ranges.
+fastapi
+uvicorn==0.54.0
+pandas==3.0.5
+scikit-learn==1.9.1
+httpx
+yfinance>=0.2.66,<2
+scipy==1.18.1
+langgraph>=1.2.0,<1.3.0
+pydantic==2.13.5
+numpy==2.5.3

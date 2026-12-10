@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ANCHOR · Research</title><link rel="stylesheet" href="/ui/anchor.css"></head><body>
+<main>
+<h1>Ask the desk. Keep only what the sources prove.</h1>
+<p class="lede">Four agents argue over signed evidence. A rule-based judge drops any claim it can't trace to a passage, and the forecast abstains when the evidence is thin.</p>
+<section class="card">
+ <div class="ask"><select id="company" aria-label="Company"></select><input id="question" maxlength="600" value="Could this quarter’s revenue growth continue?" aria-label="Research question"><button id="run">Run research</button></div>
+ <div class="chips" id="suggest"></div>
+ <div id="stepbox"></div><p id="status" class="mute" role="status"></p>
+</section>
+<div id="results"><div class="empty">Pick a company and ask a question. Every claim in the answer will link to the passage behind it.</div></div>
+<p class="mute">Educational simulation only. Not investment advice. All positions are virtual paper trades.</p>
+</main>
+<script src="/ui/ui.js"></script>
+<script>
+brand('r');const steps=stepper();steps.el.hidden=true;$('stepbox').append(steps.el);
+loadCompanies($('company')).catch(()=>$('status').textContent='Could not load companies — check price and evidence files.');
+['Could this quarter’s revenue growth continue?','What changed in borrowing costs?','Is the margin improvement repeatable?'].forEach(q=>$('suggest').append(h('button',{class:'chip',onclick:()=>{$('question').value=q;run()}},q)));
+$('run').onclick=run;$('question').onkeydown=e=>{if(e.key==='Enter')run()};
+async function run(){$('run').disabled=true;$('status').textContent='';steps.start();
+ try{const d=await runDesk({company:$('company').value,question:$('question').value});steps.finish(true);render(d);history.replaceState(null,'','#run='+d.id)}
+ catch(e){steps.finish(false);$('status').className='err';$('status').textContent=e.message}finally{$('run').disabled=false}}
+const dedupe=t=>[...new Set((t||'').split(/(?<=\.)\s+/))].join(' ');
+function render(d){const out=$('results');out.replaceChildren();
+ const f=d.forecasts?.[d.company]||{},card=d.forecast_cards?.[d.company]||{},abst=!!(card.abstain||d.abstain);
+ const decisions=Object.fromEntries((d.judge?.decisions||[]).map(x=>[x.claim_id,x]));
+ const sev=d.judge?.red_team?.severity||'low';
+ const jump=id=>{const p=document.getElementById('p-'+id);if(p){p.scrollIntoView({behavior:'smooth',block:'center'});p.classList.remove('hl');void p.offsetWidth;p.classList.add('hl')}};
+ const cite=id=>id?h('button',{class:'cite',onclick:()=>jump(id)},'['+id+']'):null;
+ out.append(h('section',{class:'card'},h('div',{class:'verdict'},gauge(f.probability,abst),h('div',{},
+   h('h2',{},abst?'Too uncertain to call':`${pct(f.probability)} chance ${d.company} beats the Nifty 50 over ${f.horizon_sessions||20} sessions`),
+   h('p',{style:'margin:0 0 8px'},abst?(card.abstain_reason||(d.abstain_reasons||[]).join('; ')||'Evidence is thin or conflicting.'):dedupe(d.judge?.argument)),
+   h('div',{class:'chips',style:'margin:0'},h('span',{class:'tag'},'Conformal set: '+((card.set||[]).join(' / ')||'—')),
+     h('span',{class:'tag '+(d.claims_ledger?.verdict_status==='ADMIT'?'ok':'')},'Gate: '+d.verdict),
+     h('span',{class:'tag '+(sev==='high'?'no':'ok')},'Red Team: '+sev),
+     h('span',{class:'tag'},(d.judge?.retained_count??0)+' claims retained')),
+   h('small',{},`As of ${card.as_of||d.cutoff} · ${d.engine} · ${d.elapsed_seconds}s · snapshot `,h('span',{class:'mono'},(card.snapshot_hash||'').slice(0,12)))))));
+ out.append(h('section',{class:'card'},h('h2',{},'The debate'),h('div',{class:'agents'},(d.opening||[]).map(o=>{const dec=decisions[o.claim_id];
+   return h('div',{class:'agent'},h('b',{},o.role,dec?h('span',{class:'tag '+(dec.decision==='retained'?'ok':'no')},dec.decision):null),h('div',{},o.argument,' ',cite(o.id)),dec?.reason?h('small',{},dec.reviewer+': '+dec.reason.replace(/^Review of [^:]+:\s*/,'')):null)})),
+   h('details',{},h('summary',{},`Cross-examination (${(d.reviews||[]).length}) · rebuttals (${(d.rebuttals||[]).length})`),
+     (d.reviews||[]).map(r=>h('p',{},h('strong',{},r.role+' → '+(r.target_claim_id||'')),' ',h('span',{class:'tag'},(r.verdict||'').replaceAll('_',' ')),' ',r.argument,' ',cite(r.id))),
+     (d.rebuttals||[]).length?(d.rebuttals).map(r=>h('p',{},h('strong',{},r.role+' rebuts '),r.argument)):h('p',{class:'mute'},'No claim was challenged, so no rebuttal round ran.')),
+   h('details',{},h('summary',{},'Retrieval trace'),(d.judge?.retrieval_trace||[]).map(t=>h('p',{class:'mute'},`${t.role} · ${t.stage} → `,t.hits.length?t.hits.map(cite):'no relevant passage')))));
+ const rp=d.replay||{};
+ out.append(h('div',{class:'grid'},
+  h('section',{class:'card'},h('h2',{},'Source passages'),(d.evidence||[]).map(e=>h('div',{class:'passage',id:'p-'+e.id},h('div',{},e.text),h('small',{},h('span',{class:'mono'},e.id),` · ${e.date} · ${e.trust_basis||(e.trusted?'trusted':'untrusted')}`)))),
+  h('section',{class:'card'},h('h2',{},'Paper portfolio'),allocation(d.weights,d.cash),
+   d.agent_signal?.reasons?.length||d.decision_trace?.shock_multiplier<1?h('p',{class:'tag warn'},'Equity overlay ×'+(d.decision_trace?.shock_multiplier??1)+' — '+(d.agent_signal?.reasons?.join('; ')||'verified policy shock')):null,
+   h('h3',{},'Historical replay'),spark(rp.equity_curve),
+   h('div',{class:'kv'},[['Return',pct(rp.total_return,1)],['Max drawdown',pct(rp.max_drawdown,1)],['Sharpe',rp.sharpe?.toFixed(2)??'—'],['10% equity shock',pct(d.stress_loss_if_equities_drop_10pct,1)],['Rate stress',pct(d.rate_stress,1)],['Test Brier',f.test_brier?.toFixed(4)??'—']].map(([k,v])=>h('div',{},k,h('strong',{},v)))),
+   h('details',{},h('summary',{},'Why these sizes'),Object.entries(d.explanations||{}).map(([c,r])=>h('p',{},h('strong',{},c+' '),r))))));
+ out.append(h('section',{class:'card'},h('h2',{},'Audit trail'),h('p',{class:'mono',style:'word-break:break-all;white-space:pre-wrap'},'run '+d.id+'\nhash '+d.audit_hash+'\nprev '+d.prev_hash),
+  h('a',{href:'/runs/'+d.id,download:d.id+'.json'},'Download the full run as JSON')));
+}
+</script></body></html>

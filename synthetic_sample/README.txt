@@ -1,0 +1,1 @@
+Fictional workflow fixture. Seed 2612. Five anonymised companies. 360 business-day sessions ending 2025-02-21. The sustained relative drift was deliberately chosen to exercise portfolio allocation. It is not evidence of investment performance. The launcher generates and signs the same inputs locally.

@@ -1,0 +1,29 @@
+{
+  "run_a": "e5064b473abf491abfc3f49a0a39992b",
+  "run_b": "b680565aad064765b5d142854f4d5121",
+  "company": "A17",
+  "probability_a": 0.9969879518072289,
+  "probability_b": 0.9969879518072289,
+  "probability_diff": 0.0,
+  "abstain_a": false,
+  "abstain_b": false,
+  "verdict_a": "no new item",
+  "verdict_b": "Admitted authenticated policy event (+1 50.0 bps)",
+  "agent_scale_a": 1.0,
+  "agent_scale_b": 1.0,
+  "weights_a": {
+    "A17": 0.1,
+    "B08": 0.1,
+    "C12": 0.1
+  },
+  "weights_b": {
+    "A17": 0.07500000000000001,
+    "B08": 0.07500000000000001,
+    "C12": 0.07500000000000001
+  },
+  "evidence_added": [
+    "policy-01"
+  ],
+  "evidence_removed": [],
+  "explanation": "Probability moved from 1.00 to 1.00. Verdict: 'no new item' -> 'Admitted authenticated policy event (+1 50.0 bps)'. Agent exposure x1.00 -> x1.00. Admitted evidence: +1 / -0."
+}
