@@ -4,3 +4,7 @@ state
 __pycache__
 .git
 submission
+
+frontend-react/node_modules
+frontend-react/dist
+anchor-demo.mp4

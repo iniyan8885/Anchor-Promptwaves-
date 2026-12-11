@@ -21,6 +21,7 @@ import numpy as np
 from sklearn.linear_model import LogisticRegression
 from fastapi import FastAPI, HTTPException, Request as HTTPRequest
 from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 app = FastAPI()
@@ -183,19 +184,24 @@ def profile():
     return {"mode":MODE,"synthetic":SYNTHETIC,"trust_issuer":TRUST_ISSUER}
 
 
+DIST = ROOT / "frontend-react" / "dist"
+if (DIST / "assets").is_dir():
+    app.mount("/assets", StaticFiles(directory=DIST / "assets"), name="assets")
+
+
 @app.get("/")
 def home():
-    return FileResponse(ROOT/"frontend/research.html")
+    return FileResponse(DIST / "index.html")
 
 
 @app.get("/research")
 def research_page():
-    return FileResponse(ROOT/"frontend/research.html")
+    return FileResponse(DIST / "index.html")
 
 
 @app.get("/judge")
 def judge_page():
-    return FileResponse(ROOT/"frontend/judge.html")
+    return FileResponse(DIST / "index.html")
 
 
 @app.get("/ui/{name}")
